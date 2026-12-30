@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou o Luiz 👋
 
-<!--
-**Luiz-sun/Luiz-sun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante focado em **Desenvolvimento Web**, construindo projetos práticos com Front-end, Back-end e Banco de Dados. Atualmente buscando minha primeira oportunidade de **estágio em Desenvolvimento Web**.
 
-Here are some ideas to get you started:
+## Tecnologias que utilizo
+- **Front-end:** HTML5, CSS3, JavaScript
+- **Back-end:** C#, Python
+- **Banco de Dados:** MySQL
+- **Ferramentas & Infra:** Git, GitHub, Linux, AWS (em estudo no Bootcamp AWS: Cibersegurança — DIO)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+- **[Portfólio Pessoal](https://github.com/Luiz-sun/PortifolioLuiz)** — Site pessoal publicado no GitHub Pages ([ver no ar](https://luiz-sun.github.io/PortifolioLuiz/))
+- **[Coffee.com](https://github.com/Luiz-sun/coffee.com)** — Landing page de cafeteria feita em HTML e CSS ([ver no ar](https://luiz-sun.github.io/coffee.com/))
+- **[APIs em C# (POO)](https://github.com/Luiz-sun/Poo)** — Estudos práticos de Programação Orientada a Objetos e APIs em C#
+
+## Contato
+- **LinkedIn:** https://www.linkedin.com/in/luiz-henrique-132ba6292/
+- **E-mail:** luizhenriqueribeiroleite6@gmail.com
